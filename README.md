@@ -4,11 +4,11 @@
 
 <br>
 
-<a href="https://github.com/Lakicc/record-plus-releases/releases/latest/download/RecordPlus-Setup-1.15.0.exe"><img src="media/download.png" alt="Download for Windows" width="260"></a>
+<a href="https://github.com/Lakicc/record-plus-releases/releases/latest/download/RecordPlus-Setup.exe"><img src="media/download.png" alt="Download for Windows" width="260"></a>
 
 **[Website](https://recordplus.noexdev.com)** · **[Watch the demo](https://recordplus.noexdev.com/#watch)** · **[Get Pro](https://buy.noexdev.com)** · **[Release notes](https://github.com/Lakicc/record-plus-releases/releases)**
 
-Windows 10 and 11 · Version 1.15.0 · About 210 MB
+Windows 10 and 11 · About 210 MB
 
 </div>
 
@@ -79,7 +79,7 @@ No payment card is needed for the trial. When it ends you can still record, edit
 
 ## Install
 
-1. [Download the installer](https://github.com/Lakicc/record-plus-releases/releases/latest/download/RecordPlus-Setup-1.15.0.exe) and open it.
+1. [Download the installer](https://github.com/Lakicc/record-plus-releases/releases/latest/download/RecordPlus-Setup.exe) and open it.
 2. The installer is not code-signed yet, so Windows may say it protected your PC and show an unknown publisher. Choose **More info**, then **Run anyway**.
 3. The app looks for new versions by itself. You can switch that off in Settings.
 
